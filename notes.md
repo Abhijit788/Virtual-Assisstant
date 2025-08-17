@@ -1,0 +1,2 @@
+- 2025-08-15T17:04: idea for CNN project
+- 2025-08-15T17:08: Canon project
